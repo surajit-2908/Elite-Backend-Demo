@@ -6,7 +6,6 @@
 vendor/
 node_modules/
 tests/
-.phpunit.cache
-.idea/
 .vscode/
+.idea/
 storage/logs/*
